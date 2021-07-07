@@ -9,5 +9,3 @@ Once you have Python installed, you can download McPy by downloading the zip fil
 Once you have Python installed, you can clone McPy's git repository by running `git clone https://github.com/mcpyproject/McPy.git` in your terminal/command prompt. Then enter into the McPy folder and run `python3 dependencies.py` (or if you are on Debian-based distributions, run as superuser). All the required dependencies will install, and then you can run `python3 main.py` to run the server.
 
 Be sure to visit our page on configuring McPy to learn the configuration!
-
-If you have any questions, join our discord server (https://discord.gg/5bRV8ut).
