@@ -1,3 +1,20 @@
-Once you have McPy installed, you might wonder "How do I change the port?" or  "How do I change the MOTD?".
+# Using server_properties.yaml
+Default Configuration
+```
+port: 25565
+ip: 127.0.0.1
+motd: A Minecraft Server
+use_blackfire: false
+max_players: 20
+```
+## Ip Address
+This is your assigned IP address. On default its assigned to localhost.
 
-As of March 30, 2021, a configuration file has not yet been added, but don't fret! A configuration file is being added soon, so look out for [PR #68](https://github.com/mcpyproject/McPy/pull/68) to be merged!
+## Port
+This is the daefault Minecraft port. Dont change this unless you are using shared Minecraft hosting.
+
+## Motd
+This is your motd and your title/description. This is fully customizable and you can even use colours. PluginAPI soon hopefully too.
+
+## Max Players
+This is the maximum amount of clients allowed on the server at a time.
